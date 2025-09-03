@@ -1,0 +1,17 @@
+
+.DS_Store
+
+build/
+DerivedData/
+
+/Tests/TestResults/
+*.xcresult
+
+*.xcuserdatad
+*.xcschememanagement.plist
+*.userstate
+
+/Packages/
+.swiftpm/
+Pods/
+Carthage/
