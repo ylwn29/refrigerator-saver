@@ -16,12 +16,15 @@ AI-Powered iOS Application for Smart Food Inventory Management
 - **Testing:** XCTest (85% coverage)
 
 ## 🚀 Getting Started
-1. Clone the repository
-  git clone https://github.com/yulun-w/refrigerator-saver.git
-  cd refrigerator-saver
+- Clone the repository
 
-2. Configure API key
-  Open the project in Xcode, navigate to AIService.swift, replace "YOUR_API_KEY_HERE" with your Google Gemini API key
+git clone https://github.com/yulun-w/refrigerator-saver.git
+cd refrigerator-saver
 
-3. Build and run
-  Select your target device/simulator to build and run
+- Configure API key
+
+Open the project in Xcode, navigate to AIService.swift, replace "YOUR_API_KEY_HERE" with your Google Gemini API key
+
+- Build and run
+
+Select your target device/simulator to build and run
