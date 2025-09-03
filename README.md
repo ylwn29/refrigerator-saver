@@ -19,6 +19,7 @@ AI-Powered iOS Application for Smart Food Inventory Management
 - Clone the repository
 
 git clone https://github.com/yulun-w/refrigerator-saver.git
+
 cd refrigerator-saver
 
 - Configure API key
